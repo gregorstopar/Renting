@@ -1478,6 +1478,18 @@ section{padding:96px 0;}
   color:var(--concrete-500);
   margin-top:-6px;
 }
+.form-botcheck{display:none;}
+.contact-form-status{
+  font-size:14px;
+  line-height:1.5;
+  padding:12px 14px;
+  border-left:3px solid var(--concrete-500);
+  background:#f4f4f4;
+}
+.contact-form-status.is-success{border-color:var(--signal-green);background:rgba(90,143,95,0.1);}
+.contact-form-status.is-error{border-color:var(--signal-red);background:rgba(199,72,47,0.08);}
+.contact-form button[disabled]{opacity:0.6;cursor:progress;}
+.contact-form-status.is-success + .contact-form-note{display:none;}
 
 /* ---------- Locations ---------- */
 .quick-contact{

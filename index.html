@@ -338,7 +338,11 @@
         </div>
       </div>
 
-      <form class="contact-form" id="contact-form">
+      <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <!-- Web3Forms (web3forms.com) emails submissions to info@renting.si. The access key is public by design. -->
+        <input type="hidden" name="access_key" value="333ab114-b6a5-422f-9c31-3b9e48837582">
+        <input type="hidden" name="from_name" value="Renting – spletna stran">
+        <input type="checkbox" name="botcheck" class="form-botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="form-field">
           <label for="cf-name" data-i18n="contact.form.name">Ime in priimek</label>
           <input type="text" id="cf-name" name="name" required data-i18n-placeholder="contact.form.namePh" placeholder="Janez Novak">
@@ -362,7 +366,8 @@
           <textarea id="cf-message" name="message" rows="5" required data-i18n-placeholder="contact.form.messagePh" placeholder="Opišite, kaj potrebujete za vaš projekt …"></textarea>
         </div>
         <button type="submit" class="btn-primary" data-i18n="contact.form.submit">Pošlji povpraševanje</button>
-        <p class="contact-form-note" data-i18n="contact.form.note">Ob oddaji se odpre vaš e-poštni odjemalec s pripravljenim sporočilom.</p>
+        <p class="contact-form-status" role="status" aria-live="polite" hidden></p>
+        <p class="contact-form-note" data-i18n="contact.form.note">Povpraševanje prejmemo po e-pošti in vam odgovorimo v enem delovnem dnevu.</p>
       </form>
     </div>
   </div>
@@ -589,7 +594,10 @@
       "contact.form.message": "Sporočilo",
       "contact.form.messagePh": "Opišite, kaj potrebujete za vaš projekt …",
       "contact.form.submit": "Pošlji povpraševanje",
-      "contact.form.note": "Ob oddaji se odpre vaš e-poštni odjemalec s pripravljenim sporočilom.",
+      "contact.form.note": "Povpraševanje prejmemo po e-pošti in vam odgovorimo v enem delovnem dnevu.",
+      "contact.form.sending": "Pošiljanje …",
+      "contact.form.success": "Hvala! Vaše povpraševanje smo prejeli in vam odgovorimo v enem delovnem dnevu.",
+      "contact.form.error": "Sporočila ni bilo mogoče poslati. Poskusite znova ali nam pišite na info@renting.si.",
       "loc.eyebrow": "Naše lokacije",
       "loc.title": "Blizu vas, po vsej Sloveniji",
       "loc.emailLabel": "E-pošta",
@@ -708,7 +716,10 @@
       "contact.form.message": "Message",
       "contact.form.messagePh": "Describe what your project needs …",
       "contact.form.submit": "Send Inquiry",
-      "contact.form.note": "Submitting this opens your email client with the message ready to send.",
+      "contact.form.note": "Your enquiry reaches us by email and we reply within one working day.",
+      "contact.form.sending": "Sending …",
+      "contact.form.success": "Thank you! We've received your enquiry and will reply within one working day.",
+      "contact.form.error": "Your message couldn't be sent. Please try again or email us at info@renting.si.",
       "loc.eyebrow": "Our Locations",
       "loc.title": "Near you, all across Slovenia",
       "loc.emailLabel": "Email",
